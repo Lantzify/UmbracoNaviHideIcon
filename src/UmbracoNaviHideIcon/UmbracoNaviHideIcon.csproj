@@ -18,6 +18,7 @@
 		<Title>UmbracoNaviHideIcon</Title>
 		<Authors>Lantzify</Authors>
 		<Owners>Lantzify</Owners>
+		<PackageIcon>logo.png</PackageIcon>
 		<PackageIconUrl></PackageIconUrl>
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>
 		<PackageProjectUrl>https://github.com/Lantzify/UmbracoNaviHideIcon</PackageProjectUrl>
@@ -33,4 +34,11 @@
 
 		<PackageOutputPath>./build/Release</PackageOutputPath>
 	</PropertyGroup>
+
+		<ItemGroup>
+			<None Include="..\..\assets\logo.png">
+						<Pack>True</Pack>
+						<PackagePath></PackagePath>
+				</None>
+		</ItemGroup>
 </Project>
