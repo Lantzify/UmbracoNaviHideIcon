@@ -4,7 +4,6 @@ UmbracoNaviHide is a umbraco v17+ package that displays an icon on the content n
 ![version](https://img.shields.io/nuget/v/UmbracoNaviHideIcon?label=version)
 [![Nuget](https://img.shields.io/nuget/dt/UmbracoNaviHideIcon?color=2346c018&logo=Nuget)](https://www.nuget.org/packages/Umbraconavihideicon)
 [![Umbraco](https://img.shields.io/badge/marketplace-umbraco-283a97)](https://marketplace.umbraco.com/package/umbraconavihideicon)
-[![Umbraco](https://img.shields.io/badge/our-umbraco-%233544b1)](https://our.umbraco.com/packages/backoffice-extensions/umbraconavihideicon/)
 
 ![preview](assets/preview.gif)
 ![preview](assets/preview.PNG)
